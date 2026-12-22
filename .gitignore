@@ -1,0 +1,30 @@
+# Runtime data and credentials must never be committed.
+i4ai-wifi.txt
+*.zip
+dist/
+credential.xml
+*.clixml
+state.json
+last-run.json
+campusnet.log*
+launcher.log*
+run.lock
+backups/
+state-before-credential-change-*.json
+*.tmp
+*.dpapi
+lab-settings.json
+lab-state.json
+lab-comparison.json
+lab-compare.request
+lab-reauth.request
+lab-manager.lock
+lab-wifi.log*
+campus-last-run.json
+__pycache__/
+
+# Editor and OS files.
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
